@@ -2,4 +2,4 @@
 
 DNS is a Service / API built using .NET Core for providing drones a bank location based on location coordinates.
 
-Start Here [1 Prerequisites](Prerequisites)
+Start Here [-Prerequisites](Prerequisites)
