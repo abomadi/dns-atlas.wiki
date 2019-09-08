@@ -2,4 +2,4 @@
 
 DNS is a Service / API built using .NET Core for providing drones a bank location based on location coordinates.
 
-Start Here [Prerequisites](https://github.com/abomadi/dns-atlas/wiki/1.-Prerequisites)
+Please read the documentation on how to use this project starting [Here](1.-SolutionArchitecture)
